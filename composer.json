@@ -1,0 +1,40 @@
+{
+    "name": "megzo/acumatica-xrp-integrator",
+    "description": "Framework-agnostic PHP toolkit to integrate e-commerce platforms with Acumatica ERP (XRP): OAuth2 ROPC REST client for Stock Items / Sales Orders / Customers, plus HMAC-signed webhook signing & verification.",
+    "type": "library",
+    "keywords": ["acumatica", "xrp", "erp", "ecommerce", "rest", "oauth2", "webhook", "hmac", "integration", "sdk"],
+    "homepage": "https://github.com/forint573/Acumatica-XRP-PHP-Integrator",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "MEGZO_tech",
+            "email": "forint@megzo.biz"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Megzo\\Acumatica\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Megzo\\Acumatica\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

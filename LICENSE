@@ -1,0 +1,42 @@
+MEGZO_tech Commercial License
+Copyright (c) 2026 MEGZO_tech. All rights reserved.
+
+"Software" means the source code, object code, documentation, and all other
+files contained in this repository.
+
+This Software is the proprietary property of MEGZO_tech. It is made
+source-available for evaluation and reference ONLY. It is NOT open-source and is
+NOT free software.
+
+1. NO LICENSE BY DEFAULT. No right to use, run, copy, deploy, modify, merge,
+   publish, distribute, sublicense, host, or sell the Software — in whole or in
+   part, in source or compiled form — is granted, except under a separate,
+   valid, paid commercial license agreement executed with MEGZO_tech.
+
+2. EVALUATION ONLY. You may view and clone this repository solely to evaluate
+   the Software. Any use in or toward a product, service, internal tool, or any
+   production or commercial purpose requires a paid commercial license.
+
+3. ATTRIBUTION (REQUIRED). Every permitted use must retain — visibly and without
+   alteration or removal — this copyright notice and an attribution to
+   "MEGZO_tech" as the author, in the source code, in any product or service
+   that incorporates the Software, and in its accompanying documentation.
+
+4. NO TRADEMARK / NO AFFILIATION. No trademark rights are granted. "Acumatica"
+   is a trademark of Acumatica, Inc.; this project is independent and is not
+   affiliated with, endorsed by, or sponsored by Acumatica, Inc. See
+   TRADEMARKS.md.
+
+5. TERMINATION. Any use, reproduction, or distribution outside the terms above
+   automatically terminates all rights and may constitute copyright
+   infringement, subject to civil and criminal remedies.
+
+6. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL MEGZO_tech BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+To purchase a commercial license, visit https://megzo.biz
+or contact MEGZO_tech: forint@megzo.biz
