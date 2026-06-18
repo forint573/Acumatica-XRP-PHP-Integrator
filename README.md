@@ -13,6 +13,16 @@ It gives you the two hard, reusable pieces — talking to Acumatica securely, an
 
 ---
 
+### 🇷🇴 Descriere (RO)
+
+**Integrare PHP pentru Acumatica ERP (XRP).** Un set de unelte care rezolvă cele două părți grele și refolosibile ale oricărei integrări de e‑commerce cu Acumatica: clientul REST securizat (autentificare OAuth2 ROPC, cu cache și reîmprospătare de token) și semnarea și verificarea HMAC a webhook‑urilor. Rămâne de făcut doar maparea propriilor produse și comenzi. În plus, traduce erorile Acumatica în cauza reală (de exemplu câmpul respins de ERP), nu doar „HTTP 500". Produs comercial MEGZO_tech, cu licență cu plată la [megzo.biz](https://megzo.biz).
+
+### 🇭🇺 Leírás (HU)
+
+**PHP integráció az Acumatica ERP‑hez (XRP).** Eszközkészlet, amely minden Acumatica e‑kereskedelmi integráció két nehéz, újrahasznosítható részét megoldja: a biztonságos REST‑klienst (OAuth2 ROPC hitelesítés, token‑gyorsítótárazással és ‑frissítéssel) és a webhookok HMAC‑aláírását és ‑ellenőrzését. Így csak a saját termékek és rendelések megfeleltetése marad hátra. Ráadásul az Acumatica hibáit a tényleges okukra fordítja le (például az ERP által elutasított mezőre), nem csak „HTTP 500" kódot mutat. Kereskedelmi MEGZO_tech termék, fizetős licenccel a [megzo.biz](https://megzo.biz) oldalon.
+
+---
+
 ## What's in the box
 
 - **`AcumaticaClient`** — a clean Acumatica REST client:
